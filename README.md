@@ -1,11 +1,11 @@
 # Hi there, I'm Teetath 👋
 
 **Computer Engineering Student @ Mahidol University**  
-Interested in Backend Development, Embedded Systems, Database Design, and UI/UX.
+Interested in Backend Development, Embedded Systems, Database Design, Networking, and UI/UX.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Skills
 
 **Languages**  
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -22,12 +22,15 @@ Interested in Backend Development, Embedded Systems, Database Design, and UI/UX.
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+**Networking & Datacom (Coursework & Lab)**  
+![Cisco](https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+- VLANs, Spanning Tree Protocol (STP), FHRP, IPv4/IPv6 Static Routing
+
 ---
 
 ### 🚀 Featured Projects
 
-* **[Smart Checkout Backend](#)** – Automated retail item detection & checkout calculation API using FastAPI, OpenCV, Ultralytics YOLO, and PaddleOCR.
-* **[ATmega328p Matrix Keypad & LCD](#)** – Embedded C firmware for reading a 4x4 matrix keypad and rendering input on a 16x2 HD44780 LCD.
+- **[Smart Checkout Backend](#)** – Automated retail item detection & checkout calculation API using FastAPI, OpenCV, Ultralytics YOLO, and PaddleOCR.
 
 ---
 
@@ -38,5 +41,5 @@ Interested in Backend Development, Embedded Systems, Database Design, and UI/UX.
 ---
 
 ### 📫 Connect with me
-* **Email:** your.email@example.com
-* **LinkedIn:** [linkedin.com/in/your-profile](#)
+- **Email:** teetathboss@gmail.com
+- **LinkedIn:** [linkedin.com/in/teetath-prapasanon-123556372](https://www.linkedin.com/in/teetath-prapasanon-123556372/)
