@@ -36,7 +36,7 @@ Interested in Backend Development, Embedded Systems, Database Design, Networking
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bosz2231&show_icons=true&theme=tokyonight)
 
 ---
 
